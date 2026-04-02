@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<title>Пример CSS всех заданий</title>
+	<style>
+		/* Цвета */
+		h1 { color: green; text-align: right; font-size: 50px; font-weight: bold; font-style: normal; font-family: Arial; }
+		h2 { color: blue; text-align: center; font-size: 40px; font-weight: normal; font-style: italic; font-family: Arial; width: 300px; margin: 0 auto; }
+		h3 { color: red; text-align: center; font-size: 30px; font-weight: normal; font-style: normal; font-family: Arial; }
+
+		p { 
+			color: orange; 
+			width: 300px; 
+			text-align: justify; 
+			font: bold italic 30px/45px Arial; 
+			text-indent: 50px; 
+			line-height: 1.5;
+			font-family: Arial;
+		}
+
+		/* Таблицы */
+		table { width: 500px; border-collapse: collapse; margin-bottom: 20px; }
+		th { text-align: left; font-weight: normal; }
+		td { text-align: center; font-weight: bold; }
+
+		/* Списки */
+		ul, ol { margin-bottom: 20px; }
+		li.odd { color: red; }
+		li.eve { color: green; }
+
+		/* div с цветами */
+		.div-red { color: red; }
+		.div-green { color: green; }
+		.div-blue { color: deepskyblue; }
+
+		/* span для цветного текста */
+		.red { color: red; font-size: 30px; }
+
+		/* Эффекты текста */
+		.underline { text-decoration: underline; }
+		.overline { text-decoration: overline; }
+		.line-through { text-decoration: line-through; }
+		.no-decoration { text-decoration: none; }
+
+		/* Жирность и курсив */
+		.bold { font-weight: bold; }
+		.italic { font-style: italic; }
+	</style>
+</head>
+<body>
+
+	<h1>Главный заголовок страницы</h1>
+
+	<h2>Второстепенный заголовок 1</h2>
+	<p>Языки программирования <b>PHP</b> и <b>JavaScript</b> позволяют сделать сайт динамичным, то есть реагировать на действия пользователя. Например, можно сделать красивую выпадающую менюшку или слайдер.</p>
+	<p>Для этого пишутся скрипты (англ. <i>script</i> - "сценарий") - программы, позволяющие реагировать на действия пользователя. Скрипты бывают двух видов:</p>
+	<ul>
+		<li class="odd">те, которые выполняются на сервере, а результат их выполнения приходит в браузер уже готовым. Это скрипты на языке <b>PHP</b>. На нём пишутся <b>CMS-ки</b> – системы управления контентом.</li>
+		<li class="eve">те, которые выполняются прямо в браузере пользователя. Это скрипты на языке <b>JavaScript</b>. Они чаще всего используются для того, чтобы сделать страницу удобной и красивой.</li>
+	</ul>
+
+	<h2>Второстепенный заголовок 2</h2>
+	<p>Некоторый длинный текст для демонстрации выравнивания, жирности, курсивного текста и межстрочного интервала. Пример текста для абзаца.</p>
+	<p>Ещё один абзац для тестирования стилей, включая красную строку и выравнивание текста по ширине.</p>
+
+	<h2>Второстепенный заголовок 3</h2>
+	<table border="1">
+		<tr>
+			<td>Ячейка 1</td>
+			<td>Ячейка 2</td>
+			<td>Ячейка 3</td>
+		</tr>
+		<tr>
+			<td>Ячейка 4</td>
+			<td>Ячейка 5</td>
+			<td>Ячейка 6</td>
+		</tr>
+		<tr>
+			<td>Ячейка 7</td>
+			<td>Ячейка 8</td>
+			<td>Ячейка 9</td>
+		</tr>
+	</table>
+
+	<div class="div-red">
+		<h2>Див красный</h2>
+		<p>Текст внутри первого блока div красного цвета.</p>
+	</div>
+	<div class="div-green">
+		<h2>Див зеленый</h2>
+		<p>Текст внутри второго блока div зеленого цвета.</p>
+	</div>
+	<div class="div-blue">
+		<h2>Див голубой</h2>
+		<p>Текст внутри третьего блока div голубого цвета.</p>
+	</div>
+
+	<h2>Проверка всех популярных шрифтов</h2>
+	<p style="font-family: 'Times New Roman';">Это текст с шрифтом Times New Roman</p>
+	<p style="font-family: Arial;">Это текст с шрифтом Arial</p>
+	<p style="font-family: Georgia;">Это текст с шрифтом Georgia</p>
+	<p style="font-family: Verdana;">Это текст с шрифтом Verdana</p>
+	<p style="font-family: 'Trebuchet MS';">Это текст с шрифтом Trebuchet MS</p>
+	<p style="font-family: Impact;">Это текст с шрифтом Impact</p>
+	<p style="font-family: 'Arial Black';">Это текст с шрифтом Arial Black</p>
+	<p style="font-family: 'Comic Sans MS';">Это текст с шрифтом Comic Sans MS</p>
+	<p style="font-family: 'Courier New';">Это текст с шрифтом Courier New</p>
+
+	<p class="red">Красный текст с font-size 30px</p>
+
+	<p class="underline">Текст с нижним подчеркиванием</p>
+	<p class="overline">Текст с верхним подчеркиванием</p>
+	<p class="line-through">Перечеркнутый текст</p>
+	<p class="no-decoration"><a href="#">Ссылка без подчеркивания</a></p>
+
+</body>
+</html>
